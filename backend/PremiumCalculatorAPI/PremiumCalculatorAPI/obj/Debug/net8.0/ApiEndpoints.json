@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PremiumCalculatorAPI.Controllers.PremiumController",
+    "Method": "CalculatePremium",
+    "RelativePath": "api/v1/Premium/calculate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PremiumRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PremiumCalculatorAPI.Controllers.PremiumController",
+    "Method": "GetOccupations",
+    "RelativePath": "api/v1/Premium/occupations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

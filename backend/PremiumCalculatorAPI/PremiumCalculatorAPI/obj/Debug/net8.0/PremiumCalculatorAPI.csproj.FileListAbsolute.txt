@@ -1,0 +1,191 @@
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.Development.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.staticwebassets.endpoints.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.exe
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.deps.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.runtimeconfig.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.pdb
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.AssemblyReference.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rpswa.dswa.cache.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfoInputs.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfo.cs
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.CoreCompileInputs.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjimswa.dswa.cache.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/scopedcss/bundle/PremiumCalculatorAPI.styles.css
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.development.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.upToDateCheck.txt
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumC.4323D7FF.Up2Date
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/refint/PremiumCalculatorAPI.dll
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.pdb
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.genruntimeconfig.cache
+C:/Users/patraav/OneDrive - MUFG Pension & Market Services/Personal/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/ref/PremiumCalculatorAPI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.Development.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.staticwebassets.endpoints.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.exe
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.deps.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.runtimeconfig.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.pdb
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Http.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.ApiExplorer.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.AssemblyReference.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rpswa.dswa.cache.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfoInputs.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfo.cs
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.CoreCompileInputs.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjimswa.dswa.cache.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/scopedcss/bundle/PremiumCalculatorAPI.styles.css
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.development.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.upToDateCheck.txt
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumC.4323D7FF.Up2Date
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/refint/PremiumCalculatorAPI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.pdb
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.genruntimeconfig.cache
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/ref/PremiumCalculatorAPI.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/MySqlConnector.dll
+C:/Users/patraav/Desktop/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.Development.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.deps.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.runtimeconfig.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.pdb
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Http.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.ApiExplorer.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/MySqlConnector.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.AssemblyReference.cache
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfoInputs.cache
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfo.cs
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.CoreCompileInputs.cache
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.development.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.PremiumCalculatorAPI.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.build.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/scopedcss/bundle/PremiumCalculatorAPI.styles.css
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumC.4323D7FF.Up2Date
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/refint/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.pdb
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.genruntimeconfig.cache
+/Users/avikpatra/Projects/Capgemini/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/ref/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.Development.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/appsettings.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.deps.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.runtimeconfig.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/PremiumCalculatorAPI.pdb
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Http.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Asp.Versioning.Mvc.ApiExplorer.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/MySqlConnector.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.AssemblyReference.cache
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfoInputs.cache
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.AssemblyInfo.cs
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.csproj.CoreCompileInputs.cache
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.build.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.development.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.PremiumCalculatorAPI.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.build.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.PremiumCalculatorAPI.props
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/scopedcss/bundle/PremiumCalculatorAPI.styles.css
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumC.4323D7FF.Up2Date
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/refint/PremiumCalculatorAPI.dll
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.pdb
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/PremiumCalculatorAPI.genruntimeconfig.cache
+/Users/avikpatra/Projects/Capgemini/codeing test/backend/PremiumCalculatorAPI/PremiumCalculatorAPI/obj/Debug/net8.0/ref/PremiumCalculatorAPI.dll
